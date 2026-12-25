@@ -2,7 +2,7 @@
 
 Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 153 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: Dec 25, 2026
+Last update: Dec 25, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
