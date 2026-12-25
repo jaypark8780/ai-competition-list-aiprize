@@ -147,7 +147,7 @@ writeFileSync(README, `# AI Competition List by AIprize.net
 
 Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](${SITE}/): ${competitions} AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: ${fullDate(today)}
+Last update: ${fullDate(today)} (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
