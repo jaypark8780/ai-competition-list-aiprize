@@ -1,14 +1,14 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 155 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 153 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
 Last update: Dec 26, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
 | [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 13 |
-| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 12 |
-| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 70 |
+| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 11 |
+| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 69 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 60 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
 | [Conferences](#conferences) | AI conferences and summits, by event day | 37 |
@@ -18,8 +18,6 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 
 ### Last chance this week
 
-- [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37), Dec 25, 2026
-- [SLAY HACKS](https://aiprize.net/listings/47), Dec 25, 2026
 - [Computational Science Challenge](https://aiprize.net/listings/212), Dec 26, 2026
 - [GenHacks](https://aiprize.net/listings/45), Dec 26, 2026
 - [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211), Dec 26, 2026
@@ -61,7 +59,6 @@ Models, agents and predictions scored on a leaderboard or by judges. [See them o
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37) | Dec 25, 2026 | Online | – | $150,000+ Prize Money<br>_Cash not confirmed_ |
 | [Predicting Employee Attrition](https://aiprize.net/listings/17) | Dec 31, 2026 | Online | Free | – |
 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20) | Jan 5, 2027 | Online | Free | $400,000 |
 | [NFL Big Data Bowl 2027](https://aiprize.net/listings/24) | Jan 6, 2027 | Online | Free | $100,000 |
@@ -80,7 +77,6 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [SLAY HACKS](https://aiprize.net/listings/47) | Dec 25, 2026 | Online | Free | $4,500<br>_Cash not confirmed_ |
 | [Computational Science Challenge](https://aiprize.net/listings/212) | Dec 26, 2026 | Online | Free | – |
 | [GenHacks](https://aiprize.net/listings/45) | Dec 26, 2026 | Online | Free | CA$1,050<br>_Cash not confirmed_ |
 | [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211) | Dec 26, 2026 | Online | Free | – |
