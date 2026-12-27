@@ -1,6 +1,6 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 154 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 152 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
 Last update: Dec 27, 2026 (UTC)
 
@@ -8,7 +8,7 @@ Last update: Dec 27, 2026 (UTC)
 | --- | --- | --- |
 | [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 13 |
 | [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 12 |
-| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 69 |
+| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 67 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 60 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
 | [Conferences](#conferences) | AI conferences and summits, by event day | 37 |
@@ -18,8 +18,6 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 
 ### Last chance this week
 
-- [Computational Science Challenge](https://aiprize.net/listings/212), Dec 26, 2026
-- [GenHacks](https://aiprize.net/listings/45), Dec 26, 2026
 - [AI for Humanity](https://aiprize.net/listings/209), Dec 27, 2026
 - [checkpoint x lineage — unfinished business](https://aiprize.net/listings/77), Dec 27, 2026
 - [ForgeHacks December 2026](https://aiprize.net/listings/46), Dec 27, 2026
@@ -40,7 +38,7 @@ AI-made films, ads, music videos and artwork. [See them on AIprize.net](https://
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [OMNI Tokyo — International AI Film Festival 2027](https://aiprize.net/listings/188) | Jan 1, 2027 | Tokyo, Japan | Free | ¥50,000 per award<br>_Cash not confirmed_ |
+| [OMNI Tokyo — International AI Film Festival 2027](https://aiprize.net/listings/188) | Jan 1, 2027 | Tokyo, Japan | Free | ¥100,000 cash for short film & animation, ¥50,000 for commercial & special awards |
 | [NEW TAKE ON AI — Newtake AI Video Contest](https://aiprize.net/listings/184) | Jan 5, 2027 | Online (South Korea) | Free | ₩50,240,000 in prizes and plans<br>_Part cash, part other prizes_ |
 | [Chroma Awards — Season 2](https://aiprize.net/listings/187) | Jan 7, 2027 | Online | Free | – |
 | [SIADAFF — Seoul International AI Advertising Video Festival](https://aiprize.net/listings/185) | Jan 7, 2027 | Seoul, South Korea | ₩49,900 early bird (then ₩99,000) | – |
@@ -51,7 +49,7 @@ AI-made films, ads, music videos and artwork. [See them on AIprize.net](https://
 | [Chicago AI Film Festival 2027](https://aiprize.net/listings/193) | Jan 31, 2027 | Chicago, USA | Free until Dec 31, 2026; US$45 Jan 1–31, 2027 | See page |
 | [Kursaal-AI Film Festival San Sebastián 2027](https://aiprize.net/listings/194) | Jan 31, 2027 | San Sebastián, Spain | €10 | Trophies<br>_Not cash_ |
 | [AARON Awards 2027 — AI in Advertising](https://aiprize.net/listings/189) | Feb 28, 2027 | Online (Australia) | Free until Jan 15, 2027 (then US$150–250) | – |
-| [Runway AI Film Festival](https://aiprize.net/listings/38) | Apr 5, 2027 | New York, USA | Free | $50,000 + Runway credits<br>_Cash not confirmed_ |
+| [Runway AI Film Festival](https://aiprize.net/listings/38) | Apr 5, 2027 | New York, USA | Free | $50,000 + 1,000,000 Runway credits<br>_Cash not confirmed_ |
 | [GAIMVA 2027 — Global AI Music Video Awards](https://aiprize.net/listings/195) | Apr 30, 2027 | Online | &#36;30 per category until Dec 31, 2026; &#36;40 until Apr 30, 2027 | $1,000 cash |
 
 ## Research and data science
@@ -79,8 +77,6 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [Computational Science Challenge](https://aiprize.net/listings/212) | Dec 26, 2026 | Online | Free | – |
-| [GenHacks](https://aiprize.net/listings/45) | Dec 26, 2026 | Online | Free | CA$1,050<br>_Cash not confirmed_ |
 | [AI for Humanity](https://aiprize.net/listings/209) | Dec 27, 2026 | Online | Free | – |
 | [checkpoint x lineage — unfinished business](https://aiprize.net/listings/77) | Dec 27, 2026 | Online | Free | $25,563<br>_Cash not confirmed_ |
 | [ForgeHacks December 2026](https://aiprize.net/listings/46) | Dec 27, 2026 | Online | Free | $33,001<br>_Mostly credits and software. Only a small part is cash_ |
