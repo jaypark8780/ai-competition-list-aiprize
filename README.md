@@ -1,13 +1,13 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 153 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 154 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: Dec 26, 2026 (UTC)
+Last update: Dec 27, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
 | [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 13 |
-| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 11 |
+| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 12 |
 | [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 69 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 60 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
@@ -20,7 +20,6 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 
 - [Computational Science Challenge](https://aiprize.net/listings/212), Dec 26, 2026
 - [GenHacks](https://aiprize.net/listings/45), Dec 26, 2026
-- [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211), Dec 26, 2026
 - [AI for Humanity](https://aiprize.net/listings/209), Dec 27, 2026
 - [checkpoint x lineage — unfinished business](https://aiprize.net/listings/77), Dec 27, 2026
 - [ForgeHacks December 2026](https://aiprize.net/listings/46), Dec 27, 2026
@@ -28,6 +27,8 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 - [NeuroAI Hackathon](https://aiprize.net/listings/59), Dec 27, 2026
 - [UrbanForge: Engineering Tomorrow's Cities](https://aiprize.net/listings/210), Dec 28, 2026
 - [ConstructEd 2026](https://aiprize.net/listings/53), Dec 29, 2026
+- [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211), Dec 30, 2026
+- [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37), Dec 31, 2026
 - [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61), Dec 31, 2026
 - [Predicting Employee Attrition](https://aiprize.net/listings/17), Dec 31, 2026
 - [Zyrelyx Global AI Hackathon](https://aiprize.net/listings/49), Dec 31, 2026
@@ -59,6 +60,7 @@ Models, agents and predictions scored on a leaderboard or by judges. [See them o
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
+| [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37) | Dec 31, 2026 | Online | – | $150,000+ Prize Money<br>_Cash not confirmed_ |
 | [Predicting Employee Attrition](https://aiprize.net/listings/17) | Dec 31, 2026 | Online | Free | – |
 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20) | Jan 5, 2027 | Online | Free | $400,000 |
 | [NFL Big Data Bowl 2027](https://aiprize.net/listings/24) | Jan 6, 2027 | Online | Free | $100,000 |
@@ -79,7 +81,6 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 | --- | --- | --- | --- | --- |
 | [Computational Science Challenge](https://aiprize.net/listings/212) | Dec 26, 2026 | Online | Free | – |
 | [GenHacks](https://aiprize.net/listings/45) | Dec 26, 2026 | Online | Free | CA$1,050<br>_Cash not confirmed_ |
-| [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211) | Dec 26, 2026 | Online | Free | – |
 | [AI for Humanity](https://aiprize.net/listings/209) | Dec 27, 2026 | Online | Free | – |
 | [checkpoint x lineage — unfinished business](https://aiprize.net/listings/77) | Dec 27, 2026 | Online | Free | $25,563<br>_Cash not confirmed_ |
 | [ForgeHacks December 2026](https://aiprize.net/listings/46) | Dec 27, 2026 | Online | Free | $33,001<br>_Mostly credits and software. Only a small part is cash_ |
@@ -87,6 +88,7 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 | [NeuroAI Hackathon](https://aiprize.net/listings/59) | Dec 27, 2026 | Online | Free | $50<br>_Cash not confirmed_ |
 | [UrbanForge: Engineering Tomorrow's Cities](https://aiprize.net/listings/210) | Dec 28, 2026 | Online | Free | – |
 | [ConstructEd 2026](https://aiprize.net/listings/53) | Dec 29, 2026 | Online | Free | $500 |
+| [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211) | Dec 30, 2026 | Online | Free | – |
 | [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61) | Dec 31, 2026 | Online | Free | $1,000<br>_Cash not confirmed_ |
 | [Zyrelyx Global AI Hackathon](https://aiprize.net/listings/49) | Dec 31, 2026 | Online | Free | $15,000<br>_Not cash_ |
 | [QTigerTraceX](https://aiprize.net/listings/97) | Jan 4, 2027 | Chennai- tamilnadu, India | Free | ₹30,000<br>_Not confirmed. The page gives both ₹30,000 and ₹10,000 as the cash amount_ |
@@ -167,7 +169,6 @@ Listed by event day; sign-up can end earlier. [See them on AIprize.net](https://
 | [Robotics Inference Hackathon (General Instinct x Manifest Ventures)](https://aiprize.net/listings/104) | Jan 9–10, 2027 | San Francisco, USA | Free | See page |
 | [SB Hacks XIII](https://aiprize.net/listings/159) | Jan 9–10, 2027 | Isla Vista, USA | Free | – |
 | [World Models Overnight Hackathon](https://aiprize.net/listings/146) | Jan 9–10, 2027 | Bengaluru, India | Free | – |
-| [NYSE Wired Physical AI Hackathon](https://aiprize.net/listings/182) | Jan 10–12, 2027 | Online | – | See page |
 | [Monthly Hackathon: AI Agent Hackathon Series](https://aiprize.net/listings/109) | Jan 12–13, 2027 | Menlo Park, USA | Free | – |
 | [Qoder Beyond Coding AI Hackathon](https://aiprize.net/listings/150) | Jan 12, 2027 | Singapore | Free | – |
 | [Robot Hackathon: Sim to Real (West Coast)](https://aiprize.net/listings/111) | Jan 14–16, 2027 | San Francisco, USA | Free | – |
@@ -212,6 +213,7 @@ Listed by event day; sign-up can end earlier. [See them on AIprize.net](https://
 | [AI Jam: Show Us What You’ve Built](https://aiprize.net/listings/200) | Feb 23, 2027 | London, UK | From $10 | – |
 | [Agents & APIs Hackathon London - Postman x Claude](https://aiprize.net/listings/138) | Feb 27, 2027 | London, UK | Free | £11,700 in cash and prizes, including £6,600 for first place, £3,300 for second place,…<br>_Part cash, part other prizes_ |
 | [Global AI Hackathon 8](https://aiprize.net/listings/183) | Feb 27–28, 2027 | Stanford, USA | Free | $30,000+ in prizes<br>_Cash and API credits_ |
+| [TAFF: Tokyo AI Film Festival 2027](https://aiprize.net/listings/220) | Apr 6, 2027 | Minato City, Japan | Free | – |
 | [2027 Enterprise AI Deployment Awards](https://aiprize.net/listings/153) | Jun 8, 2027 | Singapore | Free | – |
 
 ## Grants and startup credits
@@ -250,7 +252,7 @@ AI conferences and summits, by event day. [See them on AIprize.net](https://aipr
 | [WSDM 2027](https://aiprize.net/listings/13) | Feb 15–19, 2027 | Hong Kong | – |
 | [AAAI 2027](https://aiprize.net/listings/1) | Feb 16–23, 2027 | Montréal, Canada | – |
 | [The Agent Engineering (AgentEng) Conference London: Builder's Edition](https://aiprize.net/listings/137) | Feb 24, 2027 | London, UK | From $99 |
-| [Data AI Sovereignty Summit](https://aiprize.net/listings/144) | Feb 25, 2027 | Paris, France | From $239 |
+| [Data AI Sovereignty Summit](https://aiprize.net/listings/144) | Feb 25, 2027 | Paris, France | From $336 |
 | [GeekWire AI Summit](https://aiprize.net/listings/127) | Feb 25–26, 2027 | Seattle, USA | From $150 |
 | [Going AI-Native Summit](https://aiprize.net/listings/124) | Feb 25, 2027 | New York, USA | From $250 |
 | [AI 2030 Venture Summit](https://aiprize.net/listings/125) | Mar 3, 2027 | New York, USA | Free |
