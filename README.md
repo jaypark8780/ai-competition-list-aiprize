@@ -2,7 +2,7 @@
 
 Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 152 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: Dec 28, 2026 (UTC)
+Last update: Dec 29, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
@@ -29,6 +29,8 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 - [OMNI Tokyo — International AI Film Festival 2027](https://aiprize.net/listings/188), Jan 1, 2027
 - [UEC BuildFest](https://aiprize.net/listings/221), Jan 3, 2027
 - [QTigerTraceX](https://aiprize.net/listings/97), Jan 4, 2027
+- [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20), Jan 5, 2027
+- [NEW TAKE ON AI — Newtake AI Video Contest](https://aiprize.net/listings/184), Jan 5, 2027
 
 ## Film, video and art
 
