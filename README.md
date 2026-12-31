@@ -1,14 +1,14 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 163 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 160 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
 Last update: Dec 31, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
-| [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 20 |
-| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 13 |
-| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 66 |
+| [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 19 |
+| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 12 |
+| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 65 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 64 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
 | [Conferences](#conferences) | AI conferences and summits, by event day | 39 |
@@ -18,9 +18,6 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 
 ### Last chance this week
 
-- [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37), Dec 30, 2026
-- [Dobogó AI Series Awards 2027](https://aiprize.net/listings/222), Dec 30, 2026
-- [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211), Dec 30, 2026
 - [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61), Dec 31, 2026
 - [NYSE Wired Physical AI Hackathon](https://aiprize.net/listings/182), Dec 31, 2026
 - [Predicting Employee Attrition](https://aiprize.net/listings/17), Dec 31, 2026
@@ -41,7 +38,6 @@ AI-made films, ads, music videos and artwork. [See them on AIprize.net](https://
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [Dobogó AI Series Awards 2027](https://aiprize.net/listings/222) | Dec 30, 2026 | Online | Free | $30,000 cash |
 | [OMNI Tokyo — International AI Film Festival 2027](https://aiprize.net/listings/188) | Jan 1, 2027 | Tokyo, Japan | Free | ¥100,000 cash for short film & animation, ¥50,000 for commercial & special awards |
 | [NEW TAKE ON AI — Newtake AI Video Contest](https://aiprize.net/listings/184) | Jan 5, 2027 | Online (South Korea) | Free | ₩50,240,000 in prizes and plans<br>_Part cash, part other prizes_ |
 | [Chroma Awards — Season 2](https://aiprize.net/listings/187) | Jan 7, 2027 | Online | Free | – |
@@ -68,7 +64,6 @@ Models, agents and predictions scored on a leaderboard or by judges. [See them o
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37) | Dec 30, 2026 | Online | – | $150,000+ Prize Money<br>_Cash not confirmed_ |
 | [Predicting Employee Attrition](https://aiprize.net/listings/17) | Dec 31, 2026 | Online | Free | – |
 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20) | Jan 5, 2027 | Online | Free | $400,000 |
 | [NFL Big Data Bowl 2027](https://aiprize.net/listings/24) | Jan 6, 2027 | Online | Free | $100,000 |
@@ -88,7 +83,6 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [NeuroQuest - Exploring the Science of the Mind](https://aiprize.net/listings/211) | Dec 30, 2026 | Online | Free | – |
 | [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61) | Dec 31, 2026 | Online | Free | $1,000<br>_Cash not confirmed_ |
 | [NYSE Wired Physical AI Hackathon](https://aiprize.net/listings/182) | Dec 31, 2026 | Online | – | See page |
 | [Zyrelyx Global AI Hackathon](https://aiprize.net/listings/49) | Dec 31, 2026 | Online | Free | $14,375<br>_Not cash_ |
