@@ -2,7 +2,7 @@
 
 Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 163 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: Dec 30, 2026 (UTC)
+Last update: Dec 31, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
@@ -31,6 +31,9 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 - [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20), Jan 5, 2027
 - [NEW TAKE ON AI — Newtake AI Video Contest](https://aiprize.net/listings/184), Jan 5, 2027
 - [NFL Big Data Bowl 2027](https://aiprize.net/listings/24), Jan 6, 2027
+- [Chroma Awards — Season 2](https://aiprize.net/listings/187), Jan 7, 2027
+- [Interloop AI Hackathon](https://aiprize.net/listings/73), Jan 7, 2027
+- [SIADAFF — Seoul International AI Advertising Video Festival](https://aiprize.net/listings/185), Jan 7, 2027
 
 ## Film, video and art
 
@@ -101,7 +104,7 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 | [12 days of AI](https://aiprize.net/listings/82) | Jan 14, 2027 | Online | Free | $86,680<br>_Not cash_ |
 | [Syntax Summit](https://aiprize.net/listings/52) | Jan 14, 2027 | Online | Free | – |
 | [Code for Humanity](https://aiprize.net/listings/48) | Jan 15, 2027 | Online | Free | – |
-| [Steel City Codes Healthcare Hackathon](https://aiprize.net/listings/89) | Jan 15, 2027 | Online | Free | $680 |
+| [Steel City Codes Healthcare Hackathon](https://aiprize.net/listings/89) | Jan 15, 2027 | Online | Free | $680<br>_Cash not confirmed_ |
 | [ContextCon: Remember Everything](https://aiprize.net/listings/179) | Jan 17, 2027 | Online | Free | – |
 | [CruzHacks 2027](https://aiprize.net/listings/92) | Jan 17, 2027 | UC Santa Cruz - Stevenson Event Center | Free | $80,000<br>_Not confirmed. The organizers have not published a prize list_ |
 | [DragonHacks 2027: Fire and Ice](https://aiprize.net/listings/80) | Jan 17, 2027 | Bossone Research Ctr - Drexel University | Free | – |
