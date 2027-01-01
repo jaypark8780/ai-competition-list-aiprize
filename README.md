@@ -1,14 +1,14 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 164 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 159 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
 Last update: Jan 1, 2027 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
 | [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 19 |
-| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 13 |
-| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 67 |
+| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 11 |
+| [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 64 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 65 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
 | [Conferences](#conferences) | AI conferences and summits, by event day | 40 |
@@ -18,11 +18,6 @@ Pick a name to open its page on AIprize.net, with the details and the organizer'
 
 ### Last chance this week
 
-- [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37), Dec 31, 2026
-- [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61), Dec 31, 2026
-- [NYSE Wired Physical AI Hackathon](https://aiprize.net/listings/182), Dec 31, 2026
-- [Predicting Employee Attrition](https://aiprize.net/listings/17), Dec 31, 2026
-- [Zyrelyx Global AI Hackathon](https://aiprize.net/listings/49), Dec 31, 2026
 - [OMNI Tokyo — International AI Film Festival 2027](https://aiprize.net/listings/188), Jan 1, 2027
 - [QTigerTraceX](https://aiprize.net/listings/97), Jan 4, 2027
 - [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20), Jan 5, 2027
@@ -65,8 +60,6 @@ Models, agents and predictions scored on a leaderboard or by judges. [See them o
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [ARC White-Box Estimation Challenge 2026](https://aiprize.net/listings/37) | Dec 31, 2026 | Online | – | $150,000+ Prize Money<br>_Cash not confirmed_ |
-| [Predicting Employee Attrition](https://aiprize.net/listings/17) | Dec 31, 2026 | Online | Free | – |
 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://aiprize.net/listings/20) | Jan 5, 2027 | Online | Free | $400,000 |
 | [NFL Big Data Bowl 2027](https://aiprize.net/listings/24) | Jan 6, 2027 | Online | Free | $100,000 |
 | [The Pokémon Company - PTCG AI Battle Challenge Playground](https://aiprize.net/listings/25) | Jan 8, 2027 | Online | Free | – |
@@ -85,9 +78,6 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 
 | Competition | Enter by | Where | Entry fee | Prize |
 | --- | --- | --- | --- | --- |
-| [CSAI RESEARCH \| WINTER 26](https://aiprize.net/listings/61) | Dec 31, 2026 | Online | Free | $1,000<br>_Cash not confirmed_ |
-| [NYSE Wired Physical AI Hackathon](https://aiprize.net/listings/182) | Dec 31, 2026 | Online | – | See page |
-| [Zyrelyx Global AI Hackathon](https://aiprize.net/listings/49) | Dec 31, 2026 | Online | Free | $14,375<br>_Not cash_ |
 | [QTigerTraceX](https://aiprize.net/listings/97) | Jan 4, 2027 | Chennai- tamilnadu, India | Free | ₹30,000<br>_Not confirmed. The page gives both ₹30,000 and ₹10,000 as the cash amount_ |
 | [Interloop AI Hackathon](https://aiprize.net/listings/73) | Jan 7, 2027 | Gurugram, Delhi NCR (Exact Venue TBA), India | Free | ₹65,000 |
 | [AI in Finance: Investing & Financial Decisions](https://aiprize.net/listings/58) | Jan 10, 2027 | Online | Free | – |
