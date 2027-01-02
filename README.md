@@ -1,13 +1,13 @@
 # AI Competition List by AIprize.net
 
-Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 159 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
+Where can you enter your AI film, model, agent or app next? This is the daily list from [AIprize.net](https://aiprize.net/): 161 AI competitions and hackathons around the world, and the grants, conferences and exhibitions around them.
 
-Last update: Jan 1, 2027 (UTC)
+Last update: Jan 2, 2027 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
-| [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 19 |
-| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 11 |
+| [Film, video and art](#film-video-and-art) | AI-made films, ads, music videos and artwork | 20 |
+| [Research and data science](#research-and-data-science) | Models, agents and predictions scored on a leaderboard or by judges | 12 |
 | [Hackathons to enter](#hackathons-to-enter) | Build something with AI and submit it before the date | 64 |
 | [Hackathons and challenges to attend](#hackathons-and-challenges-to-attend) | Listed by event day; sign-up can end earlier | 65 |
 | [Grants and startup credits](#grants-and-startup-credits) | Funding and free credits for AI work, no fixed date | 11 |
@@ -39,6 +39,7 @@ AI-made films, ads, music videos and artwork. [See them on AIprize.net](https://
 | [Chroma Awards — Season 2](https://aiprize.net/listings/187) | Jan 7, 2027 | Online | Free | – |
 | [SIADAFF — Seoul International AI Advertising Video Festival](https://aiprize.net/listings/185) | Jan 7, 2027 | Seoul, South Korea | ₩49,900 early bird (then ₩99,000) | – |
 | [Otaku Senryu Cat Ear Character Contest](https://aiprize.net/listings/244) | Jan 11, 2027 | Online | No fee mentioned on the official page | ¥100,000 cash for the best human-made character, ¥50,000 cash for the best AI-made one |
+| [AI Action: Alibaba Cloud AI Film Competition 2027](https://aiprize.net/listings/255) | Jan 14, 2027 | Online | No fee mentioned on the official page | US&#36;179,500 cash in total, up to US&#36;52,400 per film |
 | [Flick AI Film Festival 2027](https://aiprize.net/listings/190) | Jan 15, 2027 | Online | Free | &#36;27,500 cash across 8 awards (Best Film: &#36;10,000) |
 | [WAIFF USA 2027 — World AI Film Festival, Los Angeles](https://aiprize.net/listings/191) | Jan 20, 2027 | Los Angeles, USA | Late-deadline fee on FilmFreeway | 12 trophies; 5 works advance to WAIFF Cannes<br>_Not cash_ |
 | [LundinStudio AI Film Festival](https://aiprize.net/listings/192) | Jan 21, 2027 | Helensburgh, Australia | Fee on FilmFreeway | US$300 + entry fee back + 3-month PromptFrenzy plan<br>_US$300 is cash, plus the entry fee back and a software plan_ |
@@ -49,7 +50,7 @@ AI-made films, ads, music videos and artwork. [See them on AIprize.net](https://
 | [Athana Awards — Season 1](https://aiprize.net/listings/230) | Feb 15, 2027 | Online | Free | See page |
 | [AARON Awards 2027 — AI in Advertising](https://aiprize.net/listings/189) | Feb 28, 2027 | Online (Australia) | Free until Jan 15, 2027 (then US$150–250) | – |
 | [Prix Ars Electronica 2027](https://aiprize.net/listings/227) | Mar 3, 2027 | Linz, Austria | Free | €10,000 cash for the winner of each main category |
-| [Runway AI Film Festival](https://aiprize.net/listings/38) | Apr 5, 2027 | New York, USA | Free | $50,000 + 1,000,000 Runway credits<br>_Cash, plus Runway credits. First place in film is $50,000 in cash_ |
+| [Runway AI Film Festival](https://aiprize.net/listings/38) | Apr 5, 2027 | New York, USA | Free | $50,000 + Runway credits<br>_Cash, plus Runway credits. First place in film is $50,000 in cash_ |
 | [GAIMVA 2027 — Global AI Music Video Awards](https://aiprize.net/listings/195) | Apr 30, 2027 | Online | &#36;30 per category until Dec 31, 2026; &#36;40 until Apr 30, 2027 | $1,000 cash |
 | [AI for Good Film Festival 2027](https://aiprize.net/listings/228) | May 1, 2027 | Geneva, Switzerland | – | See page |
 | [Sin Cámara 2027 — AI Short Film Festival](https://aiprize.net/listings/229) | May 5, 2027 | Online | Free | Prizes to be announced |
@@ -66,6 +67,7 @@ Models, agents and predictions scored on a leaderboard or by judges. [See them o
 | [Name That LLM](https://aiprize.net/listings/23) | Jan 14, 2027 | Online | Free | $50,000 |
 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://aiprize.net/listings/21) | Jan 20, 2027 | Online | Free | $150,000 |
 | [Santa 2026 - The Elf Calculator](https://aiprize.net/listings/19) | Jan 28, 2027 | Online | Free | $50,000 |
+| [Predict Rental Price](https://aiprize.net/listings/253) | Jan 31, 2027 | Online | Free | – |
 | [PetFinder.my - AI Fur Good](https://aiprize.net/listings/16) | Feb 28, 2027 | Online | Free | $50,000 |
 | [Generalist Gaming Agent](https://aiprize.net/listings/18) | Mar 1, 2027 | Online | Free | $50,000 |
 | [Novartis - Breast Cancer Progression Prediction](https://aiprize.net/listings/15) | Mar 18, 2027 | Online | Free | $50,000 |
@@ -114,7 +116,7 @@ Build something with AI and submit it before the date. [See them on AIprize.net]
 | [Columbia DevFest 2027](https://aiprize.net/listings/87) | Feb 7, 2027 | Columbia University | Free | – |
 | [SpartaHack 12](https://aiprize.net/listings/90) | Feb 7, 2027 | MSU - STEM Building | Free | – |
 | [Swift Hacks](https://aiprize.net/listings/248) | Feb 7, 2027 | Online | Free | – |
-| [QuantHacks](https://aiprize.net/listings/238) | Feb 10, 2027 | Online | Free | $5,040<br>_Cash not confirmed_ |
+| [QuantHacks](https://aiprize.net/listings/238) | Feb 10, 2027 | Online | Free | $23,000<br>_Cash not confirmed_ |
 | [DeveloperWeek 2027 Hackathon](https://aiprize.net/listings/62) | Feb 11, 2027 | Santa Clara Convention Center | Free | $15,000<br>_The $12,500 overall prize is not cash. Sponsor prizes are separate_ |
 | [AGENTRA 2K26](https://aiprize.net/listings/60) | Feb 12, 2027 | Online | Free | – |
 | [BurHacks - AI For The Little Things](https://aiprize.net/listings/71) | Feb 12, 2027 | Online | Free | $4,590<br>_Not cash_ |
@@ -267,7 +269,7 @@ AI conferences and summits, by event day. [See them on AIprize.net](https://aipr
 | [CHI 2027](https://aiprize.net/listings/3) | May 10–14, 2027 | Pittsburgh, USA | – |
 | [Eurographics 2027](https://aiprize.net/listings/6) | May 10–14, 2027 | Lucca, Italy | – |
 | [WWW 2027](https://aiprize.net/listings/14) | May 10–14, 2027 | Dublin, Ireland | – |
-| [London AI Conference 2027](https://aiprize.net/listings/139) | May 20, 2027 | London, UK | From £22 |
+| [London AI Conference 2027](https://aiprize.net/listings/139) | May 20, 2027 | London, UK | From £45 |
 | [ICRA 2027](https://aiprize.net/listings/9) | May 24–28, 2027 | Seoul, South Korea | – |
 | [NAACL 2027](https://aiprize.net/listings/10) | Jun 1–5, 2027 | San Francisco, USA | – |
 | [CascadiaJS 2027: Web + AI Conference](https://aiprize.net/listings/128) | Jun 7–8, 2027 | Seattle, USA | From $399 |
